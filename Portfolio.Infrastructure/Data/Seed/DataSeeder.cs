@@ -83,13 +83,13 @@ public class DataSeeder
 
         var settings = new SiteSettings
         {
-            SiteTitle = "Oluwatobi Adejoro — Senior Fullstack Software Engineer",
+            SiteTitle = "Oluwatobi Adejoro — Senior Software Engineer",
             Monogram = "OA",
             FaviconUrl = "assets/img/favicon2.jpg",
             DefaultTheme = "dark",
-            CopyrightText = "© 2025 Oluwatobi Adejoro. All rights reserved.",
-            FooterTagline = "Engineered with modern web standards, strict typing & high performance.",
-            MetaDescription = "Portfolio of Oluwatobi Adejoro, a passionate and detail-oriented Fullstack Software Engineer specializing in React, Node.js, NestJS, Angular, and ASP.NET Core.",
+            CopyrightText = "© 2026 Oluwatobi Adejoro. All rights reserved.",
+            FooterTagline = "Full-Stack, Distributed Systems & Applied AI — Engineered for scale & resilience.",
+            MetaDescription = "Portfolio of Oluwatobi Adejoro, Senior Software Engineer specializing in end-to-end system architecture, high-throughput backend services, and AI-enabled web applications across C# (.NET 8/10, ASP.NET Core), Node.js (NestJS, Express), Python (FastAPI), Angular, and React.",
             FormspreeEndpoint = "https://formspree.io/f/xoqrgaab"
         };
 
@@ -103,19 +103,19 @@ public class DataSeeder
         var profile = new Profile
         {
             FullName = "Oluwatobi Adejoro",
-            PrimaryTitle = "Software Engineer",
-            SidebarTitle = "Software Engineer",
+            PrimaryTitle = "Senior Software Engineer",
+            SidebarTitle = "Senior Software Engineer",
             AvatarImageUrl = "assets/img/parsonal-info/oluwatobi-img.jpg",
-            AvatarAltText = "Oluwatobi Adejoro - Senior Fullstack Software Engineer",
-            Email = "Adejorotgold1@yahoo.com",
+            AvatarAltText = "Oluwatobi Adejoro - Senior Software Engineer",
+            Email = "adejorotgold1@yahoo.com",
             Phone = "+2347080506879",
             PhoneDisplay = "+234 708 050 6879",
             WhatsappUrl = "https://wa.me/2347080506879",
-            Location = "Lagos Nigeria",
-            LocationDisplay = "Lagos / Remote Global",
+            Location = "Lagos, Nigeria",
+            LocationDisplay = "Lagos, Nigeria (Global Remote)",
             Birthday = new DateTime(1999, 6, 24, 0, 0, 0, DateTimeKind.Utc),
             CvFileUrl = Environment.GetEnvironmentVariable("INITIAL_CV_URL") ?? string.Empty,
-            CvDownloadName = "OLUWATOBI_Adejoro_CV.docx",
+            CvDownloadName = "OLUWATOBI_Adejoro_CV.pdf",
             IsAvailable = true,
             AvailabilityText = "Available for opportunities",
             EmploymentStatus = "Open to Offers",
@@ -127,7 +127,7 @@ public class DataSeeder
             YearsExperienceLabel = "Production Systems",
             ProjectsCompleted = 10,
             ProjectsCompletedSuffix = "10+",
-            ProjectsLabel = "Web & Cloud APIs"
+            ProjectsLabel = "SaaS, AI & Enterprise"
         };
 
         await _context.Profiles.AddAsync(profile);
@@ -155,20 +155,20 @@ public class DataSeeder
 
         var hero = new HeroSection
         {
-            CategoryBadgeText = "Software Engineer ",
+            CategoryBadgeText = "Full-Stack • Distributed Systems • Applied AI",
             CategoryBadgeIcon = "code_blocks",
-            Headline = "Architecting Scalable, User-Centric Digital Experiences",
-            BioLead = "Software engineer with 7+ years of experience, specializing in backend development with ASP.NET Core and C#, alongside \nstrong Node.js/NestJS expertise. I build RESTful APIs and scalable backend systems using .NET 6/7/8, EF Core, and SQL \nServer/PostgreSQL, applying SOLID principles, OOP, dependency injection, and async/await patterns to keep codebases clean \nand testable. \nI'm equally comfortable across the full stack -- integrating backend services with React and Angular frontends -- and have shipped \nwork spanning fintech, SaaS, and public sector platforms. I'm experienced with Git-based workflows, pull requests, code review, \nand unit testing (xUnit, NUnit, Moq, Jest), and have deployed and managed services on Azure, AWS, and GCP. ",
-            BioFrontend = "On the frontend, I leverage modern frameworks like React and Angular to translate complex design concepts into responsive, accessible, and high-performance user interfaces. My expertise ensures optimal user experience across diverse devices and browsers.",
-            BioBackend = "For the backend, I possess strong capabilities in Node.js, utilizing frameworks such as Express.js and NestJS to build scalable and efficient APIs and server-side logic. Additionally, I am proficient in ASP.NET Core, enabling me to engineer dependable enterprise applications across diverse architectural patterns.",
+            Headline = "Architecting High-Throughput Systems & AI-Enabled Web Platforms",
+            BioLead = "Senior Software Engineer specializing in end-to-end system architecture, high-throughput backend services, and AI-enabled web applications across C# (.NET 8/10, ASP.NET Core), Node.js (NestJS, Express), and Python (FastAPI).",
+            BioFrontend = "Proven track record leading engineering teams and shipping multi-tenant SaaS, legal-tech, fintech, and e-commerce platforms from architectural design to cloud production—paired with responsive Angular, React, and Next.js frontends.",
+            BioBackend = "Combines Clean Architecture & DDD, asynchronous messaging (RabbitMQ), distributed caching (Redis), and enterprise security (Keycloak IAM, Cloudflare WAF) with applied AI workflows (RAG, LLM orchestration, OCR pipelines) on Azure, GCP, and AWS.",
             PrimaryCtaText = "Explore Featured Works",
-            PrimaryCtaUrl = "portfolio.html",
+            PrimaryCtaUrl = "portfolio",
             PrimaryCtaIcon = "layers",
             SecondaryCtaText = "Inspect Tech Stack",
-            SecondaryCtaUrl = "resume.html",
+            SecondaryCtaUrl = "resume",
             SecondaryCtaIcon = "terminal",
             TertiaryCtaText = "Track Record",
-            TertiaryCtaUrl = "resume.html#experience",
+            TertiaryCtaUrl = "resume#experience",
             TertiaryCtaIcon = "history_edu"
         };
 
@@ -181,9 +181,9 @@ public class DataSeeder
 
         var cards = new List<PhilosophyCard>
         {
-            new() { Icon = "speed", Title = "Performance First", Description = "Sub-second latencies, tree-shaken bundles, optimized SQL queries & Redis caching.", SortOrder = 1, AccentColor = "#8b5cf6" },
-            new() { Icon = "security", Title = "Enterprise Grade", Description = "Strict typing, JWT/OAuth2 mechanisms, role-based access, and clean domain design.", SortOrder = 2, AccentColor = "#10b981" },
-            new() { Icon = "devices", Title = "Fluid UI / UX", Description = "Responsive precision, accessible semantic layouts, and tactile motion design.", SortOrder = 3, AccentColor = "#0ea5e9" }
+            new() { Icon = "speed", Title = "High-Throughput & Caching", Description = "15–85ms median execution, Redis caching, rate-limiting, RabbitMQ workers & k6 load-tested resilience.", SortOrder = 1, AccentColor = "#8b5cf6" },
+            new() { Icon = "security", Title = "Enterprise Security & DDD", Description = "Clean Architecture, Domain-Driven Design, Keycloak SSO/IAM, Cloudflare WAF & multi-tenant RBAC.", SortOrder = 2, AccentColor = "#10b981" },
+            new() { Icon = "auto_awesome", Title = "Applied AI & Modern UI", Description = "Production RAG search, LLM orchestration, OCR pipelines paired with responsive Angular & React clients.", SortOrder = 3, AccentColor = "#0ea5e9" }
         };
 
         await _context.PhilosophyCards.AddRangeAsync(cards);
@@ -195,75 +195,69 @@ public class DataSeeder
 
         var c1 = new DisciplineCard
         {
-            IndexTag = "01 // FRONTEND",
-            Icon = "palette",
-            Title = "UI / UX Engineering",
-            Description = "My comprehensive skill set spans HTML, modern CSS, JavaScript, and encompasses strong UI/UX principles, allowing me to bridge the gap between design and development effectively. I am dedicated to optimizing application performance, ensuring cross-browser compatibility, and maintaining clean, maintainable code.",
+            IndexTag = "01 // BACKEND",
+            Icon = "dns",
+            Title = "Backend & Distributed Systems",
+            Description = "Architecting high-throughput APIs and event-driven microservices in ASP.NET Core (.NET 8/10), NestJS, Express, and Python (FastAPI) with Clean Architecture, DDD, Redis caching, and RabbitMQ queues.",
             AccentColor = "#8b5cf6",
             SortOrder = 1,
             Tags = new List<DisciplineCardTag>
             {
-                new() { TagName = "React 18", SortOrder = 1 },
-                new() { TagName = "Angular 16", SortOrder = 2 },
-                new() { TagName = "Tailwind CSS", SortOrder = 3 },
-                new() { TagName = "Accessibility (a11y)", SortOrder = 4 }
+                new() { TagName = "ASP.NET Core", SortOrder = 1 },
+                new() { TagName = "NestJS", SortOrder = 2 },
+                new() { TagName = "FastAPI", SortOrder = 3 },
+                new() { TagName = "RabbitMQ", SortOrder = 4 }
             }
         };
 
         var c2 = new DisciplineCard
         {
-            IndexTag = "02 // SYSTEMS",
-            Icon = "widgets",
-            Title = "Fullstack App Development",
-            Description = "I contribute engineering expertise to innovative projects within growth-oriented organizations, collaborating with cross-functional teams to deliver impactful solutions and continuously enhance user experiences. My commitment to continuous learning drives my pursuit of engineering excellence in every deployment.",
+            IndexTag = "02 // APPLIED AI",
+            Icon = "psychology",
+            Title = "Applied AI & Document Tech",
+            Description = "Engineering production Retrieval-Augmented Generation (RAG) search, resilient LLM API orchestration with retry/rate-limit handling, and asynchronous OCR & document processing pipelines.",
             AccentColor = "#10b981",
             SortOrder = 2,
             Tags = new List<DisciplineCardTag>
             {
-                new() { TagName = "Micro-frontends", SortOrder = 1 },
-                new() { TagName = "TypeScript", SortOrder = 2 },
-                new() { TagName = "Next.js", SortOrder = 3 },
-                new() { TagName = "State Architecture", SortOrder = 4 },
-                new() { TagName = "Angular.js", SortOrder = 5 }
+                new() { TagName = "RAG Search", SortOrder = 1 },
+                new() { TagName = "LLM APIs", SortOrder = 2 },
+                new() { TagName = "OCR / Tesseract", SortOrder = 3 },
+                new() { TagName = "LibreOffice", SortOrder = 4 }
             }
         };
 
         var c3 = new DisciplineCard
         {
-            IndexTag = "03 // INFRASTRUCTURE",
-            Icon = "dns",
-            Title = "API & Backend Architecture",
-            Description = "Possessing deep capabilities in Node.js, utilizing Express.js and NestJS to build scalable, fault-tolerant microservices and asynchronous queue pipelines. Concurrently proficient in ASP.NET Core for building secure enterprise data endpoints and multi-tier business logic engines.",
+            IndexTag = "03 // FRONTEND",
+            Icon = "widgets",
+            Title = "Full-Stack & Frontend UI",
+            Description = "Shipping multi-tenant SaaS portals, real-time WebSocket chat and scheduling workflows, and responsive, accessible interfaces built with Angular, React, Next.js, and Tailwind CSS.",
             AccentColor = "#0ea5e9",
             SortOrder = 3,
             Tags = new List<DisciplineCardTag>
             {
-                new() { TagName = "NestJS", SortOrder = 1 },
-                new() { TagName = "REST & GraphQL", SortOrder = 2 },
-                new() { TagName = "Node.js / Express", SortOrder = 3 },
-                new() { TagName = "ASP.NET Core", SortOrder = 4 },
-                new() { TagName = "Fastapi", SortOrder = 5 },
-                new() { TagName = "Postgresql", SortOrder = 6 },
-                new() { TagName = "SQL", SortOrder = 7 },
-                new() { TagName = "database", SortOrder = 8 },
-                new() { TagName = "Mongodb", SortOrder = 9 }
+                new() { TagName = "Angular", SortOrder = 1 },
+                new() { TagName = "React / Next.js", SortOrder = 2 },
+                new() { TagName = "Tailwind CSS", SortOrder = 3 },
+                new() { TagName = "TypeScript", SortOrder = 4 }
             }
         };
 
         var c4 = new DisciplineCard
         {
-            IndexTag = "04 // OPTIMIZATION",
-            Icon = "rocket_launch",
-            Title = "Performance & Code Quality",
-            Description = "Engineering applications that load fast, scale gracefully, and minimize operational costs. Dedicated to automated testing, continuous integration pipelines, cross-browser compatibility, and rigorous code review standards that eliminate technical debt before deployment.",
+            IndexTag = "04 // CLOUD & SEC",
+            Icon = "cloud_done",
+            Title = "Cloud, DevOps & Security",
+            Description = "Deploying Docker & Kubernetes workloads across Azure, GCP, and AWS—hardened with Keycloak IAM, Cloudflare WAF, automated CI/CD, and k6/xUnit/Jest test suites.",
             AccentColor = "#f59e0b",
             SortOrder = 4,
             Tags = new List<DisciplineCardTag>
             {
-                new() { TagName = "CI / CD Automation", SortOrder = 1 },
-                new() { TagName = "Docker Containers", SortOrder = 2 },
-                new() { TagName = "Core Web Vitals", SortOrder = 3 },
-                new() { TagName = "Jest / Integration", SortOrder = 4 }
+                new() { TagName = "Azure / GCP", SortOrder = 1 },
+                new() { TagName = "Docker & K8s", SortOrder = 2 },
+                new() { TagName = "Keycloak IAM", SortOrder = 3 },
+                new() { TagName = "Cloudflare WAF", SortOrder = 4 }
             }
         };
 
@@ -276,105 +270,74 @@ public class DataSeeder
 
         var e1 = new WorkExperience
         {
-            JobTitle = "Software Engineer",
+            JobTitle = "Senior Backend & Full-Stack Engineer",
             CompanyName = "TOMA Legal (TOMA Tech Ltd)",
-            EmploymentType = "Remote",
-            DateRange = "2026 — Present",
+            EmploymentType = "Legal-Tech",
+            DateRange = "June 2026 — Present",
             IsCurrent = true,
-            Description = "● Build and maintain backend services in C# / ASP.NET Core for legal-tech document management and precedent library \nproducts. \n● Integrate backend APIs with React and Angular frontends, ensuring smooth end-to-end data flow across the stack. \n● Apply SOLID and OOP principles with clean architecture to keep the codebase modular and easy to extend. \n● Collaborate with the team through Git-based workflows, pull requests, and code review.",
+            Description = "• **PHiL Document Platform Architecture:** Owned the end-to-end backend architecture and full-stack delivery of PHiL, a production legal document processing, automated template drafting, and OCR extraction platform managing 1,500+ legal documents, templates, and precedents.\n• **API Performance, Caching & Resilience:** Engineered ASP.NET Core (.NET 10) APIs with Redis caching and per-user rate-limiting (600 req/min authenticated), achieving 15–85ms median server/database execution times and sustaining 80–90 req/sec burst traffic with zero 5xx errors in k6 load benchmarks.\n• **Enterprise Security & Asynchronous Workers:** Secured multi-tenant access with Keycloak IAM and Cloudflare WAF/DNS policies while offloading heavy PDF/DOCX conversions and OCR extraction to asynchronous RabbitMQ worker pipelines.\n• **Legal Retrieve & Certify Enhancements:** Delivered production bug fixes, feature updates, and maintenance across Legal Retrieve (statutory and precedent RAG search) and Certify (study track and credential workflows), integrating Frappe ERP and Strapi CMS with React and Angular clients.",
             AccentVariant = "primary",
             SortOrder = 1,
             Technologies = new List<ExperienceTechnology>
             {
-                new() { Name = "React.js", SortOrder = 1 },
-                new() { Name = "CI/CD", SortOrder = 2 },
+                new() { Name = "ASP.NET Core (.NET 10)", SortOrder = 1 },
+                new() { Name = "Redis", SortOrder = 2 },
                 new() { Name = "RabbitMQ", SortOrder = 3 },
-                new() { Name = "ASP.NET", SortOrder = 4 },
-                new() { Name = "Reddis", SortOrder = 5 },
-                new() { Name = "Next.js", SortOrder = 6 },
-                new() { Name = "Docker", SortOrder = 7 }
+                new() { Name = "Keycloak IAM", SortOrder = 4 },
+                new() { Name = "Cloudflare WAF", SortOrder = 5 },
+                new() { Name = "k6", SortOrder = 6 },
+                new() { Name = "RAG & OCR", SortOrder = 7 },
+                new() { Name = "React & Angular", SortOrder = 8 }
             }
         };
 
         var e2 = new WorkExperience
         {
-            JobTitle = "Senior Software Developer",
-            CompanyName = "Cytech Consult",
-            EmploymentType = "Full-Time",
-            DateRange = "2024 — Present",
-            IsCurrent = true,
-            Description = "Leading the architectural design, modernization, and development of responsive cloud web applications with React, NestJS, and ASP.NET Core. Spearheaded performance optimizations reducing initial bundle payloads by 38%, established automated CI/CD deployment pipelines, and instituted code quality standards.",
-            AccentVariant = "primary",
+            JobTitle = "Backend Lead Engineer",
+            CompanyName = "Afridam AI",
+            EmploymentType = "AI SaaS Platform",
+            DateRange = "October 2025 — April 2026",
+            IsCurrent = false,
+            Description = "• **Technical Leadership & Team Enablement:** Led a team of software engineers across backend and frontend delivery—establishing code review standards, guiding junior developers through frontend/API integration bottlenecks, and owning core system architecture.\n• **Greenfield SaaS Architecture:** Architected and built the core backend from scratch using NestJS, TypeScript, Prisma, and PostgreSQL under Domain-Driven Design (DDD) and clean architecture principles.\n• **Resilient AI & Real-Time Pipelines:** Engineered fault-tolerant external AI integration services with rate-limit handling and retry resilience, alongside real-time WebSocket chat, event-driven notifications, and live specialist appointment scheduling.\n• **Commerce, Payments & Cloud Deployment:** Built multi-role access control (Admin, Specialists, Vendors), an embedded e-commerce module, and payment gateway workflows with transaction validation and error recovery on Google Cloud Platform.",
+            AccentVariant = "secondary",
             SortOrder = 2,
             Technologies = new List<ExperienceTechnology>
             {
-                new() { Name = "React 18", SortOrder = 1 },
-                new() { Name = "NestJS", SortOrder = 2 },
-                new() { Name = "ASP.NET Core", SortOrder = 3 },
+                new() { Name = "NestJS", SortOrder = 1 },
+                new() { Name = "TypeScript", SortOrder = 2 },
+                new() { Name = "Prisma", SortOrder = 3 },
                 new() { Name = "PostgreSQL", SortOrder = 4 },
-                new() { Name = "CI / CD", SortOrder = 5 }
+                new() { Name = "DDD", SortOrder = 5 },
+                new() { Name = "WebSockets", SortOrder = 6 },
+                new() { Name = "AI Integration", SortOrder = 7 },
+                new() { Name = "Google Cloud", SortOrder = 8 }
             }
         };
 
         var e3 = new WorkExperience
         {
-            JobTitle = "Endpoint Tester",
-            CompanyName = "Ike Qubicle Project",
-            EmploymentType = "Contract",
-            DateRange = "2024 — 2025",
-            IsCurrent = false,
-            Description = "Conducted comprehensive API endpoint testing, load profiling, and payload validation for distributed backend microservices. Identified race conditions, secured authorization guardrails (JWT/OAuth2), and verified edge-case resilience prior to staging and production rollouts.",
-            AccentVariant = "secondary",
+            JobTitle = "Senior Full-Stack Software Engineer",
+            CompanyName = "Cytech Consult",
+            EmploymentType = "IT Consulting",
+            DateRange = "March 2020 — Present",
+            IsCurrent = true,
+            Description = "Full-time contract engineer (2020–2025); non-exclusive consulting engagement (2025–Present)\n• **NNSS Smart School System (Backend Architecture & Full-Stack):** Architected the high-concurrency Python (FastAPI) backend and contributed across Angular portals for a campus digital wallet serving parents, students, and administrators—implementing audit-logged ledger transactions, role-based access control, and real-time spending analytics.\n• **Grace n Grit (E-Commerce & 3PL Logistics):** Stepped in during the final pre-launch sprint to resolve integration bottlenecks, harden RabbitMQ order queues and Redis caching, and finalize ASP.NET Core/Angular workflows on Azure—passing 100+ concurrent user load tests on schedule.\n• **Enterprise API & Cloud Delivery:** Built modular microservices and REST/GraphQL APIs backed by PostgreSQL, SQL Server, and MongoDB—eliminating N+1 query bottlenecks, containerizing services with Docker/Kubernetes, and automating CI/CD pipelines secured behind Cloudflare.\n• **Early Engineering Foundation (Netop Placement):** Completed an engineering internship placement at Netop Business Systems (Aug 2018 – Jan 2019) via Cytech Consult, building frontend web components in HTML, CSS, and JavaScript and adopting structured Git code review and QA practices.",
+            AccentVariant = "neutral",
             SortOrder = 3,
             Technologies = new List<ExperienceTechnology>
             {
-                new() { Name = "API Testing", SortOrder = 1 },
-                new() { Name = "Postman", SortOrder = 2 },
-                new() { Name = "Security Validation", SortOrder = 3 },
-                new() { Name = "Regression Suites", SortOrder = 4 }
+                new() { Name = "Python (FastAPI)", SortOrder = 1 },
+                new() { Name = "ASP.NET Core", SortOrder = 2 },
+                new() { Name = "Angular", SortOrder = 3 },
+                new() { Name = "RabbitMQ", SortOrder = 4 },
+                new() { Name = "Redis", SortOrder = 5 },
+                new() { Name = "Azure", SortOrder = 6 },
+                new() { Name = "PostgreSQL / SQL Server", SortOrder = 7 },
+                new() { Name = "Docker & K8s", SortOrder = 8 }
             }
         };
 
-        var e4 = new WorkExperience
-        {
-            JobTitle = "Mid Level Fullstack Web Developer",
-            CompanyName = "Cytech Consult",
-            EmploymentType = "Full-Time",
-            DateRange = "2022 — 2023",
-            IsCurrent = false,
-            Description = "Engineered fullstack features spanning Node.js/Express backends and Angular/React SPAs. Integrated third-party payment gateways, designed relational database schemas, and ensured adherence to WCAG accessibility guidelines.",
-            AccentVariant = "neutral",
-            SortOrder = 4,
-            Technologies = new List<ExperienceTechnology>
-            {
-                new() { Name = "Node.js", SortOrder = 1 },
-                new() { Name = "Angular", SortOrder = 2 },
-                new() { Name = "Express.js", SortOrder = 3 },
-                new() { Name = "MongoDB", SortOrder = 4 },
-                new() { Name = "SQL", SortOrder = 5 }
-            }
-        };
-
-        var e5 = new WorkExperience
-        {
-            JobTitle = "Jr. Frontend Web Developer",
-            CompanyName = "Cytech Consult",
-            EmploymentType = "Full-Time",
-            DateRange = "2019 — 2022",
-            IsCurrent = false,
-            Description = "Transformed Figma and Adobe XD prototypes into responsive, pixel-accurate HTML, CSS, and modern JavaScript applications. Collaborated closely with design teams to ensure flawless cross-browser compatibility and snappy animations.",
-            AccentVariant = "neutral",
-            SortOrder = 5,
-            Technologies = new List<ExperienceTechnology>
-            {
-                new() { Name = "JavaScript ES6+", SortOrder = 1 },
-                new() { Name = "CSS3 / SASS", SortOrder = 2 },
-                new() { Name = "UI/UX Principles", SortOrder = 3 },
-                new() { Name = "Bootstrap", SortOrder = 4 }
-            }
-        };
-
-        await _context.WorkExperiences.AddRangeAsync(e1, e2, e3, e4, e5);
+        await _context.WorkExperiences.AddRangeAsync(e1, e2, e3);
     }
 
     private async Task SeedEducationsAsync()
@@ -385,25 +348,14 @@ public class DataSeeder
         {
             new()
             {
-                DegreeTitle = "B.Sc. Computer Science",
-                InstitutionName = "National Open University of Nigeria (NOUN)",
-                Location = "Surulere, Lagos",
-                DateRange = "2021 — 2024",
+                DegreeTitle = "B.Sc. in Computer Science",
+                InstitutionName = "National Open University of Nigeria",
+                Location = "Lagos, Nigeria",
+                DateRange = "Graduated: September 2021",
                 Icon = "school",
-                Description = "Rigorous coursework in software engineering, algorithms, database architecture, distributed systems, and computer networks.",
+                Description = "Core foundation in software engineering, algorithms, database architecture, distributed systems, and computer networks.",
                 CredentialType = "Degree",
                 SortOrder = 1
-            },
-            new()
-            {
-                DegreeTitle = "FullStack JavaScript",
-                InstitutionName = "Cytech Technical Institute",
-                Location = "Lagos, Nigeria",
-                DateRange = "2019 — 2020",
-                Icon = "terminal",
-                Description = "Intensive practical curriculum covering ES6+, Node.js runtime, asynchronous state patterns, DOM APIs, and scalable fullstack web development.",
-                CredentialType = "Certification",
-                SortOrder = 2
             }
         };
 
@@ -414,67 +366,121 @@ public class DataSeeder
     {
         if (await _context.SkillCategories.AnyAsync()) return;
 
-        var catFrontend = new SkillCategory
+        var catBackend = new SkillCategory
         {
-            Title = "Frontend Ecosystem",
-            Subtitle = "Client interfaces & interaction",
-            Icon = "web",
+            Title = "Backend & APIs",
+            Subtitle = "High-throughput services & ORMs",
+            Icon = "dns",
             AccentColorToken = "primary",
             SortOrder = 1,
             Skills = new List<SkillItem>
             {
-                new() { Name = "React.js & Next.js", ProficiencyPercent = 95, IsPrimary = true, SortOrder = 1 },
-                new() { Name = "Angular Framework", ProficiencyPercent = 88, IsPrimary = true, SortOrder = 2 },
-                new() { Name = "TypeScript / ESNext", ProficiencyPercent = 92, IsPrimary = true, SortOrder = 3 },
-                new() { Name = "Tailwind CSS & Modern UI", ProficiencyPercent = 94, IsPrimary = true, SortOrder = 4 },
-                new() { Name = "Redux Toolkit", IsPrimary = false, SortOrder = 5 },
-                new() { Name = "RxJS", IsPrimary = false, SortOrder = 6 },
-                new() { Name = "HTML5 Semantic", IsPrimary = false, SortOrder = 7 },
-                new() { Name = "CSS Modules", IsPrimary = false, SortOrder = 8 }
+                new() { Name = "ASP.NET Core (.NET 8/10)", ProficiencyPercent = 95, IsPrimary = true, SortOrder = 1 },
+                new() { Name = "Node.js (NestJS & Express)", ProficiencyPercent = 94, IsPrimary = true, SortOrder = 2 },
+                new() { Name = "Python (FastAPI)", ProficiencyPercent = 88, IsPrimary = true, SortOrder = 3 },
+                new() { Name = "REST, GraphQL, gRPC & WebSockets", ProficiencyPercent = 93, IsPrimary = true, SortOrder = 4 },
+                new() { Name = "EF Core", IsPrimary = false, SortOrder = 5 },
+                new() { Name = "Dapper", IsPrimary = false, SortOrder = 6 },
+                new() { Name = "Prisma", IsPrimary = false, SortOrder = 7 }
             }
         };
 
-        var catBackend = new SkillCategory
+        var catFrontend = new SkillCategory
         {
-            Title = "Backend & APIs",
-            Subtitle = "Distributed services & logic",
-            Icon = "database",
+            Title = "Languages & Frontend",
+            Subtitle = "Core languages & modern UI",
+            Icon = "web",
             AccentColorToken = "secondary",
             SortOrder = 2,
             Skills = new List<SkillItem>
             {
-                new() { Name = "Node.js & Express.js", ProficiencyPercent = 94, IsPrimary = true, SortOrder = 1 },
-                new() { Name = "NestJS Architecture", ProficiencyPercent = 90, IsPrimary = true, SortOrder = 2 },
-                new() { Name = "ASP.NET Core (.NET 8/10)", ProficiencyPercent = 86, IsPrimary = true, SortOrder = 3 },
-                new() { Name = "REST & GraphQL Protocols", ProficiencyPercent = 92, IsPrimary = true, SortOrder = 4 },
-                new() { Name = "Microservices", IsPrimary = false, SortOrder = 5 },
-                new() { Name = "Entity Framework", IsPrimary = false, SortOrder = 6 },
-                new() { Name = "JWT / OAuth2", IsPrimary = false, SortOrder = 7 },
-                new() { Name = "Prisma / TypeORM", IsPrimary = false, SortOrder = 8 }
+                new() { Name = "C# & TypeScript / JS (ES6+)", ProficiencyPercent = 95, IsPrimary = true, SortOrder = 1 },
+                new() { Name = "Angular Framework", ProficiencyPercent = 92, IsPrimary = true, SortOrder = 2 },
+                new() { Name = "React & Next.js", ProficiencyPercent = 94, IsPrimary = true, SortOrder = 3 },
+                new() { Name = "Python & SQL", ProficiencyPercent = 90, IsPrimary = true, SortOrder = 4 },
+                new() { Name = "Tailwind CSS", IsPrimary = false, SortOrder = 5 },
+                new() { Name = "HTML5 / CSS3", IsPrimary = false, SortOrder = 6 },
+                new() { Name = "Redux", IsPrimary = false, SortOrder = 7 },
+                new() { Name = "Context API", IsPrimary = false, SortOrder = 8 }
+            }
+        };
+
+        var catData = new SkillCategory
+        {
+            Title = "Data, Search & Messaging",
+            Subtitle = "Databases, caching & queues",
+            Icon = "database",
+            AccentColorToken = "tertiary",
+            SortOrder = 3,
+            Skills = new List<SkillItem>
+            {
+                new() { Name = "PostgreSQL & SQL Server", ProficiencyPercent = 93, IsPrimary = true, SortOrder = 1 },
+                new() { Name = "Redis Caching & Rate-Limiting", ProficiencyPercent = 91, IsPrimary = true, SortOrder = 2 },
+                new() { Name = "RabbitMQ Async Workers", ProficiencyPercent = 90, IsPrimary = true, SortOrder = 3 },
+                new() { Name = "MongoDB, MySQL & OpenSearch", ProficiencyPercent = 87, IsPrimary = true, SortOrder = 4 },
+                new() { Name = "OpenSearch", IsPrimary = false, SortOrder = 5 },
+                new() { Name = "MySQL", IsPrimary = false, SortOrder = 6 },
+                new() { Name = "MongoDB", IsPrimary = false, SortOrder = 7 }
             }
         };
 
         var catCloud = new SkillCategory
         {
-            Title = "Data & Cloud Infra",
-            Subtitle = "Storage, cache & deployment",
+            Title = "Cloud, DevOps & Security",
+            Subtitle = "Multi-cloud, IAM & pipelines",
             Icon = "cloud_sync",
-            AccentColorToken = "tertiary",
-            SortOrder = 3,
+            AccentColorToken = "primary",
+            SortOrder = 4,
             Skills = new List<SkillItem>
             {
-                new() { Name = "PostgreSQL & SQL Server", ProficiencyPercent = 90, IsPrimary = true, SortOrder = 1 },
-                new() { Name = "MongoDB (NoSQL)", ProficiencyPercent = 88, IsPrimary = true, SortOrder = 2 },
-                new() { Name = "Docker & Containers", ProficiencyPercent = 82, IsPrimary = true, SortOrder = 3 },
-                new() { Name = "Git, CI/CD & Testing", ProficiencyPercent = 91, IsPrimary = true, SortOrder = 4 },
-                new() { Name = "Redis Cache", IsPrimary = false, SortOrder = 5 },
+                new() { Name = "Azure, GCP & AWS", ProficiencyPercent = 90, IsPrimary = true, SortOrder = 1 },
+                new() { Name = "Docker & Kubernetes", ProficiencyPercent = 88, IsPrimary = true, SortOrder = 2 },
+                new() { Name = "Keycloak (SSO/IAM) & Cloudflare", ProficiencyPercent = 89, IsPrimary = true, SortOrder = 3 },
+                new() { Name = "Azure App Services / SQL", IsPrimary = false, SortOrder = 4 },
+                new() { Name = "GitLab CI/CD", IsPrimary = false, SortOrder = 5 },
                 new() { Name = "GitHub Actions", IsPrimary = false, SortOrder = 6 },
-                new() { Name = "AWS / Vercel", IsPrimary = false, SortOrder = 7 },
-                new() { Name = "Linux / Nginx", IsPrimary = false, SortOrder = 8 }
+                new() { Name = "Cloudflare WAF/DNS/SSL", IsPrimary = false, SortOrder = 7 }
             }
         };
 
-        await _context.SkillCategories.AddRangeAsync(catFrontend, catBackend, catCloud);
+        var catAi = new SkillCategory
+        {
+            Title = "Applied AI & Document Tech",
+            Subtitle = "RAG, LLMs & OCR pipelines",
+            Icon = "psychology",
+            AccentColorToken = "secondary",
+            SortOrder = 5,
+            Skills = new List<SkillItem>
+            {
+                new() { Name = "Retrieval-Augmented Generation (RAG)", ProficiencyPercent = 88, IsPrimary = true, SortOrder = 1 },
+                new() { Name = "LLM API Orchestration", ProficiencyPercent = 90, IsPrimary = true, SortOrder = 2 },
+                new() { Name = "OCR & Document Pipelines", ProficiencyPercent = 91, IsPrimary = true, SortOrder = 3 },
+                new() { Name = "LibreOffice", IsPrimary = false, SortOrder = 4 },
+                new() { Name = "Tesseract OCR", IsPrimary = false, SortOrder = 5 },
+                new() { Name = "Azure Cognitive Services", IsPrimary = false, SortOrder = 6 }
+            }
+        };
+
+        var catArch = new SkillCategory
+        {
+            Title = "Architecture & Testing",
+            Subtitle = "System design & verification",
+            Icon = "architecture",
+            AccentColorToken = "tertiary",
+            SortOrder = 6,
+            Skills = new List<SkillItem>
+            {
+                new() { Name = "DDD, Clean Architecture & SOLID", ProficiencyPercent = 94, IsPrimary = true, SortOrder = 1 },
+                new() { Name = "Microservices & Event-Driven Design", ProficiencyPercent = 92, IsPrimary = true, SortOrder = 2 },
+                new() { Name = "k6 Load Testing & Unit/E2E Suites", ProficiencyPercent = 90, IsPrimary = true, SortOrder = 3 },
+                new() { Name = "xUnit / NUnit", IsPrimary = false, SortOrder = 4 },
+                new() { Name = "Moq", IsPrimary = false, SortOrder = 5 },
+                new() { Name = "Jest", IsPrimary = false, SortOrder = 6 },
+                new() { Name = "Cypress", IsPrimary = false, SortOrder = 7 }
+            }
+        };
+
+        await _context.SkillCategories.AddRangeAsync(catBackend, catFrontend, catData, catCloud, catAi, catArch);
     }
 
     private async Task SeedProjectsAsync()
@@ -757,52 +763,52 @@ public class DataSeeder
             new()
             {
                 PageKey = "index",
-                SeoTitle = "Oluwatobi Adejoro — Senior Fullstack Software Engineer",
-                SeoDescription = "Portfolio of Oluwatobi Adejoro, a passionate and detail-oriented Fullstack Software Engineer specializing in React, Node.js, NestJS, Angular, and ASP.NET Core.",
-                HeroHeading = "Architecting Scalable, User-Centric Digital Experiences"
+                SeoTitle = "Oluwatobi Adejoro — Senior Software Engineer",
+                SeoDescription = "Portfolio of Oluwatobi Adejoro, Senior Software Engineer specializing in end-to-end system architecture, high-throughput backend services, and AI-enabled web applications across C# (.NET 8/10, ASP.NET Core), Node.js (NestJS, Express), Python (FastAPI), Angular, and React.",
+                HeroHeading = "Architecting High-Throughput Systems & AI-Enabled Web Platforms"
             },
             new()
             {
                 PageKey = "resume",
                 SeoTitle = "Resume & Technical Skills — Oluwatobi Adejoro",
-                SeoDescription = "Professional experience, career timeline, formal education, and technical ecosystem of Oluwatobi Adejoro, Senior Fullstack Software Engineer.",
+                SeoDescription = "Professional experience, career timeline, formal education, and technical ecosystem of Oluwatobi Adejoro, Senior Software Engineer specializing in Full-Stack, Distributed Systems & Applied AI.",
                 HeroBadgeIcon = "history_edu",
                 HeroBadgeText = "Professional Track Record",
                 HeroHeading = "Experience, Credentials & Skills",
-                HeroSubtitle = "7+ continuous years engineering production web applications, distributed APIs, microservices, and responsive user interfaces."
+                HeroSubtitle = "Senior Software Engineer leading teams and architecting high-throughput distributed backends, applied AI pipelines, and multi-tenant SaaS platforms across .NET, Node.js, Python, Angular, and React."
             },
             new()
             {
                 PageKey = "portfolio",
                 SeoTitle = "Featured Works & Projects — Oluwatobi Adejoro",
-                SeoDescription = "Production applications, client ecosystems, and web systems engineered by Oluwatobi Adejoro, Senior Fullstack Software Engineer.",
+                SeoDescription = "Production multi-tenant SaaS, legal-tech, fintech, e-commerce, and AI-enabled systems engineered by Oluwatobi Adejoro, Senior Software Engineer.",
                 HeroBadgeIcon = "verified",
                 HeroBadgeText = "Engineered Implementations",
                 HeroHeading = "Featured Real-World Works",
-                HeroSubtitle = "Verified client platforms, scalable web architectures, and production systems engineered for responsive reliability."
+                HeroSubtitle = "Multi-tenant SaaS, legal-tech, fintech, e-commerce, and AI-enabled platforms engineered across .NET, NestJS, FastAPI, Angular, and React."
             },
             new()
             {
                 PageKey = "articles",
                 SeoTitle = "Technical Articles & Engineering Insights — Oluwatobi Adejoro",
-                SeoDescription = "Technical publications, backend engineering guides, and software architecture articles written by Oluwatobi Adejoro.",
+                SeoDescription = "Technical publications on ASP.NET Core (.NET 8/10), NestJS, FastAPI, distributed systems, Clean Architecture, and applied AI by Oluwatobi Adejoro.",
                 HeroBadgeIcon = "edit_note",
                 HeroBadgeText = "Knowledge Sharing",
                 HeroHeading = "Technical Writing & Architecture",
-                HeroSubtitle = "In-depth articles covering backend microservices, modular NestJS architecture, TypeScript patterns, and high-performance web engineering.",
+                HeroSubtitle = "In-depth engineering write-ups covering ASP.NET Core (.NET 8/10), NestJS, FastAPI, distributed caching, Clean Architecture/DDD, and applied AI workflows.",
                 CalloutHeadline = "Have a technical project or inquiry in mind?",
-                CalloutBody = "I am available for full-time engineering roles, contract development, and system consulting.",
+                CalloutBody = "Available for Senior Software Engineering roles, distributed systems architecture, and applied AI consulting.",
                 CalloutButtonText = "Let's Talk",
-                CalloutButtonHref = "contact.html"
+                CalloutButtonHref = "contact"
             },
             new()
             {
                 PageKey = "contact",
                 SeoTitle = "Contact & Inquiries — Oluwatobi Adejoro",
-                SeoDescription = "Get in touch with Oluwatobi Adejoro, Senior Fullstack Software Engineer. Inquire about full-time engineering roles, freelance contracts, or technical advisory.",
+                SeoDescription = "Get in touch with Oluwatobi Adejoro, Senior Software Engineer specializing in Full-Stack, Distributed Systems & Applied AI. Inquire about senior roles, contracts, or architecture advisory.",
                 HeroBadgeText = "Available for work",
                 HeroHeading = "Let's Engineer Something Remarkable",
-                HeroSubtitle = "Whether you are looking for a senior fullstack engineer for a full-time role, a robust microservices API architect, or need high-performance web consulting, my inbox is open."
+                HeroSubtitle = "Whether you are hiring a Senior Software Engineer for a full-time global remote role, architecting high-throughput distributed backends, or building applied AI & multi-tenant SaaS platforms, my inbox is open."
             }
         };
 
@@ -815,11 +821,11 @@ public class DataSeeder
 
         var items = new List<NavItem>
         {
-            new() { Label = "About", MobileLabel = "About Overview", Url = "index.html", Icon = "person", DataPage = "index.html", SortOrder = 1 },
-            new() { Label = "Resume & Skills", MobileLabel = "Resume & Skills", Url = "resume.html", Icon = "description", DataPage = "resume.html", SortOrder = 2 },
-            new() { Label = "Featured Works", MobileLabel = "Featured Works", Url = "portfolio.html", Icon = "layers", DataPage = "portfolio.html", SortOrder = 3 },
-            new() { Label = "Articles", MobileLabel = "Articles & Insights", Url = "articles.html", Icon = "edit_note", DataPage = "articles.html", SortOrder = 4 },
-            new() { Label = "Contact", MobileLabel = "Contact Inquiries", Url = "contact.html", Icon = "mail", DataPage = "contact.html", SortOrder = 5 }
+            new() { Label = "About", MobileLabel = "About Overview", Url = "./", Icon = "person", DataPage = "index", SortOrder = 1 },
+            new() { Label = "Resume & Skills", MobileLabel = "Resume & Skills", Url = "resume", Icon = "description", DataPage = "resume", SortOrder = 2 },
+            new() { Label = "Featured Works", MobileLabel = "Featured Works", Url = "portfolio", Icon = "layers", DataPage = "portfolio", SortOrder = 3 },
+            new() { Label = "Articles", MobileLabel = "Articles & Insights", Url = "articles", Icon = "edit_note", DataPage = "articles", SortOrder = 4 },
+            new() { Label = "Contact", MobileLabel = "Contact Inquiries", Url = "contact", Icon = "mail", DataPage = "contact", SortOrder = 5 }
         };
 
         await _context.NavItems.AddRangeAsync(items);
